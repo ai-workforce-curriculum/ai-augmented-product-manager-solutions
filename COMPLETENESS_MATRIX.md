@@ -2,23 +2,23 @@
 
 AI Workforce Curriculum · Level 30 · [learning](https://github.com/ai-workforce-curriculum/ai-augmented-product-manager-learning) · [solutions](https://github.com/ai-workforce-curriculum/ai-augmented-product-manager-solutions)
 
-_Generated 2026-12-06 by `aicg org completeness`._
+_Generated 2026-12-13 by `aicg org completeness`._
 
-**Overall: 45%**
+**Overall: 51%**
 
 | | Progress | Count |
 |---|---|---|
 | Learning | `█████████░` 91% | 10/11 modules complete |
-| Solutions | `░░░░░░░░░░` 0% | 0/39 exercises solved |
+| Solutions | `█░░░░░░░░░` 10% | 4/39 exercises solved |
 
 ## Modules
 
 | Module | Status | Words | Chapters | Exercises | Quiz | Solutions |
 |---|---|---|---|---|---|---|
 | `mod-001-the-delegation-decision` | ✅ Complete | 10,823 | 7 | 1 | — | 0/1 |
-| `mod-002-team-scale-evaluation-of-ai-features` | ✅ Complete | 20,224 | 8 | 4 | — | 0/4 |
-| `mod-003-prds-and-briefs-as-agent-context` | ✅ Complete | 21,712 | 8 | 4 | — | 0/4 |
-| `mod-004-prototyping-with-ai-as-a-pm` | 🟡 Skeleton | 544 | 0 | 4 | — | 0/4 |
+| `mod-002-team-scale-evaluation-of-ai-features` | ✅ Complete | 20,224 | 8 | 4 | — | 4/4 |
+| `mod-003-prds-and-briefs-as-agent-context` | ✅ Complete | 21,718 | 8 | 4 | — | 0/4 |
+| `mod-004-prototyping-with-ai-as-a-pm` | 🟡 Skeleton | 1,512 | 0 | 4 | — | 0/4 |
 | `mod-005-ai-product-strategy-and-roadmap` | ✅ Complete | 22,041 | 7 | 4 | — | 0/4 |
 | `mod-006-agent-design-autonomy-hitl-escalation` | ✅ Complete | 21,106 | 9 | 4 | — | 0/4 |
 | `mod-007-llm-technical-fluency-for-pms` | ✅ Complete | 23,913 | 10 | 4 | — | 0/4 |
