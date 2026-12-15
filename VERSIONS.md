@@ -6,3 +6,4 @@
 |---|---|---|---|
 | 2026-12-12 | `fill-mod-002-team-scale-evaluation-of-ai-features-solutions` | `mod-002-team-scale-evaluation-of-ai-features` | Fill mod-002-team-scale-evaluation-of-ai-features module exercise solutions |
 | 2026-12-14 | `fill-mod-003-prds-and-briefs-as-agent-context-solutions` | `mod-003-prds-and-briefs-as-agent-context` | Fill mod-003-prds-and-briefs-as-agent-context module exercise solutions |
+| 2026-12-15 | `fill-mod-004-prototyping-with-ai-as-a-pm-solutions` | `mod-004-prototyping-with-ai-as-a-pm` | Fill mod-004-prototyping-with-ai-as-a-pm module exercise solutions |
