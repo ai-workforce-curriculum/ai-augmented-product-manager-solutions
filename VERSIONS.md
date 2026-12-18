@@ -9,3 +9,4 @@
 | 2026-12-15 | `fill-mod-004-prototyping-with-ai-as-a-pm-solutions` | `mod-004-prototyping-with-ai-as-a-pm` | Fill mod-004-prototyping-with-ai-as-a-pm module exercise solutions |
 | 2026-12-16 | `fill-mod-005-ai-product-strategy-and-roadmap-solutions` | `mod-005-ai-product-strategy-and-roadmap` | Fill mod-005-ai-product-strategy-and-roadmap module exercise solutions |
 | 2026-12-16 | `fill-mod-006-agent-design-autonomy-hitl-escalation-solutions` | `mod-006-agent-design-autonomy-hitl-escalation` | Fill mod-006-agent-design-autonomy-hitl-escalation module exercise solutions |
+| 2026-12-18 | `fill-mod-008-ai-assisted-discovery-and-research-synthesis-solutions` | `mod-008-ai-assisted-discovery-and-research-synthesis` | Fill mod-008-ai-assisted-discovery-and-research-synthesis module exercise solutions |
