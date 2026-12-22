@@ -12,3 +12,4 @@
 | 2026-12-18 | `fill-mod-008-ai-assisted-discovery-and-research-synthesis-solutions` | `mod-008-ai-assisted-discovery-and-research-synthesis` | Fill mod-008-ai-assisted-discovery-and-research-synthesis module exercise solutions |
 | 2026-12-19 | `fill-mod-009-responsible-ai-at-product-scope-solutions` | `mod-009-responsible-ai-at-product-scope` | Fill mod-009-responsible-ai-at-product-scope module exercise solutions |
 | 2026-12-21 | `fill-mod-010-cross-functional-partnership-with-ai-builders-solutions` | `mod-010-cross-functional-partnership-with-ai-builders` | Fill mod-010-cross-functional-partnership-with-ai-builders module exercise solutions |
+| 2026-12-21 | `fill-mod-011-ai-pm-career-ladder-and-positioning-solutions` | `mod-011-ai-pm-career-ladder-and-positioning` | Fill mod-011-ai-pm-career-ladder-and-positioning module exercise solutions |
