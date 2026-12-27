@@ -2,14 +2,14 @@
 
 AI Workforce Curriculum · Level 30 · [learning](https://github.com/ai-workforce-curriculum/ai-augmented-product-manager-learning) · [solutions](https://github.com/ai-workforce-curriculum/ai-augmented-product-manager-solutions)
 
-_Generated 2026-12-21 by `aicg org completeness`._
+_Generated 2026-12-27 by `aicg org completeness`._
 
-**Overall: 95%**
+**Overall: 99%**
 
 | | Progress | Count |
 |---|---|---|
 | Learning | `██████████` 100% | 11/11 modules complete |
-| Solutions | `█████████░` 90% | 35/39 exercises solved |
+| Solutions | `██████████` 97% | 38/39 exercises solved |
 
 ## Modules
 
@@ -21,11 +21,11 @@ _Generated 2026-12-21 by `aicg org completeness`._
 | `mod-004-prototyping-with-ai-as-a-pm` | ✅ Complete | 25,773 | 8 | 4 | — | 4/4 |
 | `mod-005-ai-product-strategy-and-roadmap` | ✅ Complete | 22,041 | 7 | 4 | — | 4/4 |
 | `mod-006-agent-design-autonomy-hitl-escalation` | ✅ Complete | 21,106 | 9 | 4 | — | 4/4 |
-| `mod-007-llm-technical-fluency-for-pms` | ✅ Complete | 23,913 | 10 | 4 | — | 4/4 |
+| `mod-007-llm-technical-fluency-for-pms` | ✅ Complete | 24,141 | 10 | 4 | — | 4/4 |
 | `mod-008-ai-assisted-discovery-and-research-synthesis` | ✅ Complete | 25,628 | 9 | 4 | — | 4/4 |
-| `mod-009-responsible-ai-at-product-scope` | ✅ Complete | 24,186 | 8 | 4 | — | 4/4 |
+| `mod-009-responsible-ai-at-product-scope` | ✅ Complete | 24,271 | 8 | 4 | — | 4/4 |
 | `mod-010-cross-functional-partnership-with-ai-builders` | ✅ Complete | 23,091 | 9 | 3 | — | 3/3 |
-| `mod-011-ai-pm-career-ladder-and-positioning` | ✅ Complete | 21,082 | 9 | 3 | — | 0/3 |
+| `mod-011-ai-pm-career-ladder-and-positioning` | ✅ Complete | 21,082 | 9 | 3 | — | 3/3 |
 
 ## How this is calculated
 
